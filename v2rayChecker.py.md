@@ -49,3 +49,13 @@ example :
   ```bash
   ./v2rayChecker.py --free
   ```
+
+---
+
+tip: better to use a fixed IP address instead of fully qualified domain name (FQDN), cuz a FQDN would require a DNS lookup. When the machine does not have a working internet connection, the DNS lookup itself may block for more than a second. ([stackoverflow](https://stackoverflow.com/questions/3764291))  
++ find a current IP address for google.com (on unix) by running :
+  ```console
+  % dig +noall +answer google.com
+  ...
+  google.com.     300 IN  A   216.58.192.142
+  ```
