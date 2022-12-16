@@ -3,7 +3,7 @@
 ```
 usage: connectMe.py [-h] [-l LPORT] [--v2ray] [--ss] [--proxychains] [--system] link
 
-Simple proxy client for ss/v2ray/trojan
+Simple proxy client for ss/v2ray/trojan ( default use xray-core )
 
 positional arguments:
   link                  proxy link
