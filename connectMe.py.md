@@ -22,3 +22,21 @@ example :
 ```console
 ./connectMe.py --system --proxychains "vmess://blahblahblah"
 ```
+- To Stop Send `CTRL + C`
+
+---
++ For Run in the Background 
+  1. add an Ampersand(`&`) After Your Command
+  2. use Ctrl+Z to suspend the running process and then use `bg` (short for background) to send the process in the background
+
++ For stop 
+    ```bash
+    ps aux | grep '[c]onnectMe' | awk {'print $2'} | xargs kill -SIGINT
+    ```
+    OR
+    ```
+    fg  # then CTRL+C
+    ```
+
+ref: [Move a Foreground Process to Background](https://www.makeuseof.com/run-linux-commands-in-background)
+
