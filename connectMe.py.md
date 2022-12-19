@@ -26,8 +26,9 @@ example :
 
 ---
 + For Run in the Background 
-  1. add an Ampersand(`&`) After Your Command
-  2. use Ctrl+Z to suspend the running process and then use `bg` (short for background) to send the process in the background
+  + add an Ampersand(`&`) After Your Command  
+OR
+  + use Ctrl+Z to suspend the running process and then use `bg` (short for background) to send the process in the background
 
 + For stop 
     ```bash
