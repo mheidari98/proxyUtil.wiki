@@ -1,7 +1,7 @@
 ### Simple cli proxy client for shadowsocks, vmess, vless, trojan
 
 ```
-usage: connectMe.py [-h] [-l LPORT] [--v2ray] [--ss] [--proxychains] [--system] link
+usage: connectMe [-h] [-l LPORT] [--v2ray] [--ss] [--proxychains] [--system] link
 
 Simple proxy client for ss/v2ray/trojan ( default use xray-core )
 
@@ -20,7 +20,7 @@ options:
 
 example : 
 ```console
-./connectMe.py --system --proxychains "vmess://blahblahblah"
+connectMe --system --proxychains "vmess://blahblahblah"
 ```
 - To Stop Send `CTRL + C`
 

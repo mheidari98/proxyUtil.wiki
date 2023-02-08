@@ -1,8 +1,8 @@
 ### Simple shadowsocks, vmess, vless, trojan checker with v2ray/xray core
 
 ```
-usage: v2rayChecker.py [-h] [-f FILE] [-d DOMAIN] [-t TIMEOUT] [-l LPORT] [-v] [-vv] [-T THREADS] [-x] [--url URL] [--free]
-                       [--stdin] [--reuse] [-o OUTPUT]
+usage: v2rayChecker [-h] [-f FILE] [-d DOMAIN] [-t TIMEOUT] [-l LPORT] [-v] [-vv] [-T THREADS] [-x]
+                    [--t2exec T2EXEC] [--t2kill T2KILL] [--url URL] [--free] [--stdin] [--reuse] [-o OUTPUT]
 
 Simple proxy checker
 
@@ -20,6 +20,8 @@ options:
   -T THREADS, --threads THREADS
                         threads number, default is 10
   -x, --xray            use xray core instead v2ray
+  --t2exec T2EXEC       time to execute v2ray, default is 1
+  --t2kill T2KILL       time to kill v2ray, default is 0.1
   --url URL             get proxy from url
   --free                get free proxy
   --stdin               get proxy from stdin
@@ -31,23 +33,23 @@ options:
 example : 
 + fast checkout live proxy:
   ```bash
-  ./v2rayChecker.py -T 50 -f servers.txt
+  v2rayChecker -T 50 -f servers.txt
   ```
   or :
   ```bash
-  cat servers.txt | ./v2rayChecker.py -T 50 --stdin 
+  cat servers.txt | v2rayChecker -T 50 --stdin 
   ```
 + for check proxy in `proxy.txt` with **50** thread and **3sec** timeout with specific domain with xray core:
   ```bash
-  ./v2rayChecker.py --domain http://cp.cloudflare.com --timeout 3  -T 50 -x -f proxy.txt
+  v2rayChecker --domain http://cp.cloudflare.com --timeout 3  -T 50 -x -f proxy.txt
   ```
 + for check proxy from specific url:
   ```bash
-  ./v2rayChecker.py --url 'https://www.site.xyz/servers.txt'
+  v2rayChecker --url 'https://www.site.xyz/servers.txt'
   ```
 + get and check some free proxy:
   ```bash
-  ./v2rayChecker.py --free
+  v2rayChecker --free
   ```
 
 ---

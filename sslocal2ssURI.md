@@ -1,6 +1,6 @@
 ### ss-local command to shadowsocks URI
 ```
-usage: sslocal2ssURI.py [-h] [-i INPUT] [-f FILE] [-o OUTPUT]
+usage: sslocal2ssURI [-h] [-i INPUT] [-f FILE] [-o OUTPUT]
 
 options:
   -h, --help            show this help message and exit

@@ -1,12 +1,14 @@
 Some proxy tools
 =====================
 - [[Home]]
-- [[connectMe.py]]
-- [[shadowChecker.py]]
-- [[v2rayChecker.py]]
-- [[clashGen.py]]
-- [[sslocal2ssURI.py]]
-- [[ssURI2sslocal.py]]
+- [[connectMe]]
+- [[shadowChecker]]
+- [[v2rayChecker]]
+- [[clashGen]]
+- [[cdnGen]]
+- [[dnsChecker]]
+- [[sslocal2ssURI]]
+- [[ssURI2sslocal]]
 
 ---
 + [[Shadowsocks and V2ray Clients]]

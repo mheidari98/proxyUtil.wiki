@@ -1,8 +1,8 @@
 ### Simple shadowsocks proxy checker
 
 ```
-usage: shadowChecker.py [-h] [-f FILE] [-d DOMAIN] [-t TIMEOUT] [-l LPORT] [-v] [-vv] [-T THREADS] [--url URL] [--free] [--stdin]
-                        [--reuse] [-o OUTPUT]
+usage: shadowChecker [-h] [-f FILE] [-d DOMAIN] [-t TIMEOUT] [-l LPORT] [-v] [-vv] [-T THREADS] [--url URL]
+                     [--free] [--stdin] [--reuse] [-o OUTPUT]
 
 Simple shadowsocks proxy checker
 
@@ -32,22 +32,22 @@ example :
 
 + fast checkout live proxy:
   ```bash
-  ./shadowChecker.py -T 50 -f servers.txt
+  shadowChecker -T 50 -f servers.txt
   ```
   or :
   ```bash
-  cat servers.txt | ./shadowChecker.py -T 50 --stdin 
+  cat servers.txt | shadowChecker -T 50 --stdin 
   ```
 + for check shadowsocks proxy in shadowServer.txt with 50 thread and 3sec timeout with specific domain:
   ```bash
-  ./shadowChecker.py --domain https://www.google.com --timeout 3  -T 50 -f shadowServer.txt
+  shadowChecker --domain https://www.google.com --timeout 3  -T 50 -f shadowServer.txt
   ```
 + for check proxy from specific url:
   ```bash
-  ./shadowChecker.py --url 'https://www.site.xyz/servers.txt'
+  shadowChecker --url 'https://www.site.xyz/servers.txt'
   ```
 + get and check some free proxy:
   ```bash
-  ./shadowChecker.py --free
+  shadowChecker --free
   ```
 
